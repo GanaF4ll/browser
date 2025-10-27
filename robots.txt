@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ganaf4ll.github.io/portfolio/sitemap.xml
